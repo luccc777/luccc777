@@ -1,3 +1,8 @@
+<!-- Images are self-hosted in assets/ so the profile never shows a broken image.
+     To change the typing lines, open this URL, edit `lines=`, and save the result as assets/typing.svg:
+     https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=2800&pause=900&color=2F81F7&center=true&vCenter=true&width=640&lines=Systems+Analyst+%40+Enerlab;Running+an+IoT+fleet+of+1%2C000%2B+edge+Linux+devices;Python+%C2%B7+GCP+%C2%B7+Terraform+%C2%B7+Docker;Deep+reinforcement+learning+research+%40+FIAP
+     Icons: https://skillicons.dev (ids in each image's alt text). Badges: https://shields.io -->
+
 <p align="center">
   <img src="assets/banner.jpeg" alt="Lucas Camargo de Souza, Computer Engineering" width="100%">
 </p>
@@ -5,13 +10,13 @@
 <h1 align="center">Hi, I'm Lucas 👋</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=2800&pause=900&color=2F81F7&center=true&vCenter=true&width=640&lines=Systems+Analyst+%40+Enerlab;Running+an+IoT+fleet+of+1%2C000%2B+edge+Linux+devices;Python+%C2%B7+GCP+%C2%B7+Terraform+%C2%B7+Docker;Deep+reinforcement+learning+research+%40+FIAP" alt="Systems Analyst at Enerlab · IoT fleet of 1,000+ edge Linux devices · Python, GCP, Terraform, Docker · Deep RL research at FIAP">
+  <img src="assets/typing.svg" alt="Systems Analyst at Enerlab · IoT fleet of 1,000+ edge Linux devices · Python, GCP, Terraform, Docker · Deep RL research at FIAP">
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/lucas-camargo-de-souza-6ba25b219/"><img src="https://img.shields.io/badge/LinkedIn-Lucas_Camargo_de_Souza-0A66C2?style=flat-square" alt="LinkedIn"></a>
-  <a href="mailto:lucsouza7@gmail.com"><img src="https://img.shields.io/badge/Email-lucsouza7%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
-  <img src="https://img.shields.io/badge/S%C3%A3o_Paulo-Brazil-009739?style=flat-square" alt="São Paulo, Brazil">
+  <a href="https://www.linkedin.com/in/lucas-camargo-de-souza-6ba25b219/"><img src="assets/badges/linkedin.svg" alt="LinkedIn"></a>
+  <a href="mailto:lucsouza7@gmail.com"><img src="assets/badges/email.svg" alt="Email"></a>
+  <img src="assets/badges/location.svg" alt="São Paulo, Brazil">
 </p>
 
 ---
@@ -87,19 +92,19 @@ I like infrastructure that fixes itself, automation that removes manual work, an
 <table>
   <tr>
     <td><b>Languages</b></td>
-    <td><img src="https://skillicons.dev/icons?i=py,java,ts,bash,powershell,cpp&perline=10" alt="Python, Java, TypeScript, Bash, PowerShell, C++"></td>
+    <td><img src="assets/icons/languages.svg" alt="Python, Java, TypeScript, Bash, PowerShell, C++"></td>
   </tr>
   <tr>
     <td><b>Cloud & DevOps</b></td>
-    <td><img src="https://skillicons.dev/icons?i=gcp,terraform,docker,githubactions,linux,grafana,raspberrypi,git&perline=10" alt="Google Cloud, Terraform, Docker, GitHub Actions, Linux, Grafana, Raspberry Pi, Git"></td>
+    <td><img src="assets/icons/cloud-devops.svg" alt="Google Cloud, Terraform, Docker, GitHub Actions, Linux, Grafana, Raspberry Pi, Git"></td>
   </tr>
   <tr>
     <td><b>Data & AI</b></td>
-    <td><img src="https://skillicons.dev/icons?i=pytorch,postgres,sqlite,fastapi,flask,bun&perline=10" alt="PyTorch, PostgreSQL, SQLite, FastAPI, Flask, Bun"></td>
+    <td><img src="assets/icons/data-ai.svg" alt="PyTorch, PostgreSQL, SQLite, FastAPI, Flask, Bun"></td>
   </tr>
   <tr>
     <td><b>Learning</b></td>
-    <td><img src="https://skillicons.dev/icons?i=kubernetes,aws&perline=10" alt="Kubernetes, AWS"></td>
+    <td><img src="assets/icons/learning.svg" alt="Kubernetes, AWS"></td>
   </tr>
 </table>
 
@@ -110,8 +115,8 @@ Also: balenaOS · ThingsBoard · TimescaleDB · BigQuery · Cloud Run · Pub/Sub
 ### 📫 Let's connect
 
 <p>
-  <a href="https://www.linkedin.com/in/lucas-camargo-de-souza-6ba25b219/"><img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" height="40"></a>&nbsp;
-  <a href="mailto:lucsouza7@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" alt="Email" height="40"></a>
+  <a href="https://www.linkedin.com/in/lucas-camargo-de-souza-6ba25b219/"><img src="assets/icons/linkedin.svg" alt="LinkedIn" height="40"></a>&nbsp;
+  <a href="mailto:lucsouza7@gmail.com"><img src="assets/icons/gmail.svg" alt="Email" height="40"></a>
 </p>
 
 Happy to talk about DevOps, IoT platforms, or deep RL.
